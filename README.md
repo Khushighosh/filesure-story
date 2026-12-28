@@ -1,32 +1,19 @@
-# React + TypeScript + Vite
+# Company filings story
+Live: https://filesure-story-beta.vercel.app
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+## Run it
+npm install
+npm run dev
+npx vitest run
 
-Currently, two official plugins are available:
+## How it works
+load → validate → normalise → detect issues → build story → display
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Decisions
+- A likely unit error is corrected and marked "assumed"
+- Missing years stay blank, not zero
+- Contradicting dates are flagged, not changed
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
-
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## Limits
+- The overdue date is approximate
+- A unit error in the first or latest year isn't detected
