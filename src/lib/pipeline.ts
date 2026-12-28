@@ -60,9 +60,11 @@ export function normalise(raws: RawFiling[]) {
 const startYear = (fy: string) => Number(fy.slice(0, 4))
 const fyName = (y: number) => `${y}-${String((y + 1) % 100).padStart(2, '0')}`
 const fyOfDate = (iso: string) => fyName(Number(iso.slice(0, 4)) - (Number(iso.slice(5, 7)) < 4 ? 1 : 0))
-export const rupees = (n: number) =>
-  Math.abs(n) >= 1e7 ? `₹${+(n / 1e7).toFixed(2)} crore` : `₹${+(n / 1e5).toFixed(2)} lakh`
-
+export const rupees = (n: number) => {
+  const sign = n < 0 ? '−' : ''
+  const a = Math.abs(n)
+  return a >= 1e7 ? `${sign}₹${+(a / 1e7).toFixed(2)} crore` : `${sign}₹${+(a / 1e5).toFixed(2)} lakh`
+}
 export function detectIssues(input: Filing[], today: string) {
   const issues: Issue[] = []
 

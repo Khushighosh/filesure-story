@@ -128,7 +128,10 @@ export default function App() {
           <h2>Sales and profit</h2>
           <Chart title="Sales (revenue)" years={recent} field="revenue" assumed={assumed} />
           <Chart title="Profit or loss" years={recent} field="profit" assumed={assumed} />
-          <p className="muted">A blank year means no accounts in this data.{assumed.size > 0 && ' Amber bars use an assumed correction.'}</p>
+          <p className="muted">
+  {recent.some((y) => y.revenue === null) && `No accounts in this data for ${recent.filter((y) => y.revenue === null).map((y) => y.fy).join(', ')}.`}
+  {assumed.size > 0 && ' Amber bars use an assumed correction.'}
+</p>
         </section>
       )}
 

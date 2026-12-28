@@ -20,3 +20,4 @@ article p { margin: .2rem 0; }
 summary { cursor: pointer; padding: .5rem 0; }
 .picker { margin: 3rem 0 1rem; display: flex; flex-wrap: wrap; gap: 1rem; }
 .picker input { display: block; max-width: 100%; }
+.recharts-text { fill: var(--muted); }
