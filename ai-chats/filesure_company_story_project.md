@@ -7,7 +7,7 @@ messages: 2
 
 # FileSure company story project
 
-## Human (Dec 28, 2026, 11:13 PM):
+## Human (Dec 27, 2026, 11:13 AM):
 
 A company’s story
 Thank you for applying to FileSure. This is your take-home project: one task, about 3 hours.
@@ -61,7 +61,7 @@ Check each one against the JSON yourself, since they want to see how you verify 
 | FY 2016-17 starts at incorporation in July 2016 | Mark it as a part year |
 | Annual returns are missing for several years | Note it under data gaps |
 
-## Step by step (about 3 hours)
+## Step by step
 
 1. **0:00–0:20, plan.** Write the headline in your own words, something like "From ₹18 lakh to ₹11 crore, with a loss along the way". Sketch the order: headline, revenue and profit charts, year-by-year timeline, data problems.
 2. **0:20–0:40, setup.** Create a public repo with `index.html`, `style.css`, `script.js`, `filings.json` and `ai-chats/`. Plain HTML and JS is enough.
@@ -75,10 +75,4 @@ Check each one against the JSON yourself, since they want to see how you verify 
 - **Video (5–10 min, unscripted):** show the page, explain two or three judgement calls, and say where you checked or corrected the AI.
 - **Send:** the live link, repo and video. Open the links in a private window first.
 
-## A starting prompt
-> Read filings.json. Write plain JavaScript that removes duplicate filings, converts all money to lakhs, uses revised accounts over originals, and lists missing years and suspicious values or dates. Don't silently correct anything: return a flag with the reason for each. Show me the cleaned table before building any UI.
-
-Start with step 1 now, and send me your headline and page sketch if you'd like a critique.
-
----
 
