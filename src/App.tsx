@@ -45,7 +45,13 @@ function Chart({ title, years, field, assumed }: { title: string; years: Year[];
         <BarChart data={years}>
           <XAxis dataKey="fy" tickFormatter={(v: string) => v.slice(2)} fontSize={12} />
           <YAxis width={72} fontSize={12} tickFormatter={(v: number) => (v ? rupees(v).replace(' crore', ' Cr').replace(' lakh', ' L') : '0')} />
-          <Tooltip formatter={(v) => rupees(Number(v))} />
+          <Tooltip
+  formatter={(v) => rupees(Number(v))}
+  contentStyle={{ background: 'var(--bg)', border: '1px solid var(--line)' }}
+  labelStyle={{ color: 'var(--ink)' }}
+  itemStyle={{ color: 'var(--ink)' }}
+  cursor={{ fill: 'var(--line)', opacity: 0.4 }}
+/>
           <ReferenceLine y={0} stroke="var(--line)" />
           <Bar dataKey={field} name={title} isAnimationActive={false}>
             {years.map((y) => <Cell key={y.fy} fill={color(y)} />)}
