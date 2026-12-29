@@ -9,9 +9,6 @@ messages: 9
 
 ## Human (Dec 28, 2026, 11:13 PM):
 
-A company’s story
-Thank you for applying to FileSure. This is your take-home project: one task, about 3 hours.
-
 FileSure (filesure.in) holds the official records of every Indian company and LLP: master data, directors, financials, filings and the original MCA documents. A small team builds it with the best AI tools available.
 
 Use AI. We expect it. Claude, ChatGPT, Cursor, Copilot, anything you like. We are not testing whether you can work without AI. We are testing how well you work with it: how you prompt it, how you check it, and what you make with it.
